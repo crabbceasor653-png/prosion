@@ -1,0 +1,6 @@
+node_modules/
+uploads/
+data/messages/
+public/images/*
+!public/images/.gitkeep
+.env
